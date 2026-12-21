@@ -30,6 +30,7 @@ public class OpenAiTranslateLyricsService implements TranslateLyricsService {
         OpenAiChatModel openAiChatModel = OpenAiChatModel.builder()
                 .options(OpenAiChatOptions.builder()
                         .apiKey(apiKey)
+                        .model("gpt-6.1-terra")
                         .build())
                 .build();
 
